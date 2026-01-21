@@ -1,0 +1,5 @@
+- devcontainer isinya cuman build, dockerfile, JANGAN ditambah field yang lain
+- base image alpine
+- php, php-sqlite3, sqlite
+- gak usah ditambah yang aneh2
+- gak usah install yang lain2
